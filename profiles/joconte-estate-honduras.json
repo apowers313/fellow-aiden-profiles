@@ -1,6 +1,6 @@
 {
   "profileType": 0,
-  "title": "Joconte Estate Honduras",
+  "title": "Chocolatefish Joconte",
   "ratio": 16.5,
   "bloomEnabled": true,
   "bloomRatio": 2.0,
@@ -13,7 +13,7 @@
   "batchPulsesEnabled": true,
   "batchPulsesNumber": 6,
   "batchPulsesInterval": 30,
-  "batchPulseTemperatures": [97.5, 96.5, 95.0, 93.5, 92.5, 91.5],
+  "batchPulseTemperatures": [97.5, 97.0, 96.5, 96.5, 96.0, 96.0],
   "meta": {
     "source": "coffee-theory.md framework",
     "created": "2026-03-08",
@@ -35,6 +35,15 @@
         "+1 pulse (washed processing)",
         "+1 C start temp (high altitude >1500m)"
       ]
-    }
+    },
+    "notes": [
+      {
+        "date": "2026-03-08",
+        "brew": "v1 -- 6 C decline (97.5, 96.5, 95.0, 93.5, 92.5, 91.5)",
+        "tasting": "Light and lacking nuance. Under-extracted.",
+        "diagnosis": "Temperature decline too steep (6 C total). Later pulses at 91.5-92.5 C contributed insufficient extraction energy. Analysis of 63 example profiles confirmed that professional roasters use 0-3 C declines, not 4-7 C.",
+        "changes": "Flattened temperature curve to 1.5 C total decline (97.5, 97.0, 96.5, 96.5, 96.0, 96.0). All other parameters unchanged. Revised coffee-theory.md to recommend 0-3 C max decline."
+      }
+    ]
   }
 }

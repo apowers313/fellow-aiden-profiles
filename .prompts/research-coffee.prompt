@@ -14,6 +14,7 @@
     <Ask.Option value="washed">Washed</Ask.Option>
     <Ask.Option value="natural">Natural</Ask.Option>
     <Ask.Option value="honey">Honey</Ask.Option>
+    <Ask.Option value="anaerobic">Anaerobic / experimental</Ask.Option>
   </Ask.Select>
   <Ask.Select name="freshness" label="How fresh are the beans?" default="7-14" silent>
     <Ask.Option value="3-7">3-7 days since roast</Ask.Option>
@@ -36,7 +37,7 @@
   <Constraints>
     1. **Research the bean**: Fetch the product page (if URL provided) or use the description to identify:
        - Roast level (light / medium-light / medium / medium-dark / dark)
-       - Processing method (washed / natural / honey / unknown)
+       - Processing method (washed / natural / honey / anaerobic / unknown)
        - Origin and altitude
        - Tasting notes
        - Varietal(s)
@@ -53,38 +54,44 @@
     3. **Processing method provided by user:** {processing}. Use this instead of the product page processing method.
     </If>
 
-    4. **Apply the coffee theory** (from coffee-theory.md):
+    4. **Find similar beans in examples/**: Search our examples/ directory for profiles with similar beans (same origin, processing, roast level, altitude). List the 2-3 most similar profiles and their key parameters. Use these as a sanity check -- our new profile should be in a similar ballpark.
+
+    5. **Apply the coffee theory** (from coffee-theory.md):
        - Select the roast-level baseline profile
        - Apply processing method adjustment (+/- 1 C, +/- 1 pulse) if processing is known
        - Apply origin altitude adjustment (+/- 1 C start temp) if altitude is known
        - Apply freshness adjustment to bloom parameters based on freshness: {freshness} days
-       - Calculate the declining temperature curve for the final pulse count
+       - Use a flat or near-flat temperature curve (0-3 C max decline)
        - Cap all temperatures at the Aiden's 99 C maximum
        - Round all temperatures to 0.5 C steps
 
-    5. **Show your work**: Display a table showing the base values, each adjustment applied, and the final values so the reasoning is transparent and auditable.
+    6. **Show your work**: Display a table showing the base values, each adjustment applied, and the final values so the reasoning is transparent and auditable.
 
-    6. **Present the final profile** as a Python dict ready for the Aiden API.
+    7. **Compare to similar examples**: Verify the final profile is reasonable compared to similar beans in examples/. If our profile differs significantly from comparable high-trust examples, explain why or adjust.
+
+    8. **Save the profile** as a JSON file to profiles/ with full bean metadata in the meta section. Use the format from existing profiles (see profiles/ and examples/ for reference). Include meta.bean (roaster, name, origin, altitude, processing, roastLevel, varietals, tastingNotes, url), meta.source, meta.created, and meta.theory (baseline and adjustments applied).
   </Constraints>
 
   <If when="=autoUpload">
     <Constraint>
-      After presenting the profile, immediately write a script to tmp/ and execute it to upload the profile to the brewer. Use the standard connection pattern from test_connection.py.
+      After saving the profile JSON, upload it using: python3 push_profile.py profiles/FILENAME.json
     </Constraint>
   </If>
 
   <If when="=NOT(autoUpload)">
     <Constraint>
-      After presenting the profile, ask if the user wants to upload it to the brewer.
+      After saving the profile JSON, ask if the user wants to upload it with: python3 push_profile.py profiles/FILENAME.json
     </Constraint>
   </If>
 
   <Format>
     Structure your response as:
     1. Bean summary (origin, roast, processing, altitude, tasting notes)
-    2. Theory application table (parameter, base, adjustments, final)
-    3. Final profile (Python dict)
-    4. Rationale (1-2 sentences on why this profile should work for this bean)
+    2. Similar examples found (2-3 profiles with key parameters)
+    3. Theory application table (parameter, base, adjustments, final)
+    4. Comparison to examples (are we in the right ballpark?)
+    5. Final profile (saved to profiles/FILENAME.json)
+    6. Rationale (1-2 sentences on why this profile should work for this bean)
   </Format>
 
   <EdgeCases>
@@ -96,13 +103,17 @@
           then="cap at 99 C and note the cap was applied" />
     <When condition="adjustments push a temperature below 50 C"
           then="cap at 50 C and note the cap was applied" />
+    <When condition="a profile with the same title already exists on the brewer"
+          then="ask the user if they want to delete the old one first, or rename the new one" />
   </EdgeCases>
 
   <SuccessCriteria>
     <Criterion>All bean properties are identified or asked about</Criterion>
+    <Criterion>Similar examples are found and compared</Criterion>
     <Criterion>Profile follows the coffee-theory.md framework exactly</Criterion>
-    <Criterion>Declining temperature curve is correctly calculated</Criterion>
+    <Criterion>Temperature curve is flat or near-flat (0-3 C max decline)</Criterion>
     <Criterion>All API constraints are met (temp 50-99 C in 0.5 steps, ratio 14-20, etc.)</Criterion>
+    <Criterion>Profile is saved as JSON to profiles/ with full meta section</Criterion>
     <Criterion>Work is shown transparently</Criterion>
   </SuccessCriteria>
 

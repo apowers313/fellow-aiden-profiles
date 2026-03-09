@@ -3,7 +3,7 @@
   <Ask.Text name="coffeeName" label="Coffee name or profile title:" />
   <Ask.Select name="diagnosis" label="Quick diagnosis -- how was the cup?" default="describe" silent>
     <Ask.Option value="describe">I'll describe it (open editor)</Ask.Option>
-    <Ask.Option value="sour">Sour / sharp / thin</Ask.Option>
+    <Ask.Option value="sour">Sour / sharp / thin / lacking nuance</Ask.Option>
     <Ask.Option value="bitter">Bitter / dry / astringent</Ask.Option>
     <Ask.Option value="weak">Good flavor but too weak</Ask.Option>
     <Ask.Option value="strong">Good flavor but too strong</Ask.Option>
@@ -30,11 +30,11 @@
   </Task>
 
   <Constraints>
-    1. **Fetch the current profile** from the brewer by name to see its current values before proposing changes. Write a script to tmp/ that lists all profiles and finds the matching one.
+    1. **Find the current profile**: Look for a matching JSON file in profiles/ first. If not found, check the brewer by listing profiles via a tmp/ script.
 
     <If when="=diagnosis='describe'">
     2. **Diagnose the cup** using the extraction model from coffee-theory.md:
-       - Under-extracted: sour, sharp, thin, salty, short finish
+       - Under-extracted: sour, sharp, thin, salty, short finish, lacking nuance
        - Over-extracted: bitter, astringent, dry, harsh, lingering bad aftertaste
        - Under-strength: good flavor but too weak/watery
        - Over-strength: good flavor but too intense
@@ -63,51 +63,60 @@
     </If>
 
     <If when="=NOT(diagnosis='perfect')">
-    3. **Recommend exactly ONE adjustment** following the priority order in coffee-theory.md:
-       - Under-extracted: increase start temp 2 C > add 1 pulse > increase interval 10s > increase ratio 0.5
-       - Over-extracted: decrease end temp 2 C > remove 1 pulse > decrease interval 5s > decrease ratio 0.5
+    3. **Check for steep temperature decline first.** If the profile has >3 C total decline, flattening the curve should be the first recommendation (this is the most common cause of under-extraction).
+
+    4. **Recommend exactly ONE adjustment** following the priority order in coffee-theory.md:
+       - Under-extracted: raise all temps 1-2 C (flatten first if decline >2 C) > add 1 pulse > increase interval 10s > increase ratio 0.5
+       - Over-extracted: lower all temps 1-2 C > remove 1 pulse > decrease interval 5s > decrease ratio 0.5
        - Under-strength: decrease ratio 0.5-1.0
        - Over-strength: increase ratio 0.5-1.0
        - Channeling: add 1-2 pulses and/or increase bloom ratio to 2.5 or 3
 
-    4. **Show the specific change**: display the current value and the proposed new value.
+    5. **Compare to similar examples**: Find 1-2 similar beans in examples/ and check if our adjusted profile is in a reasonable range compared to those high-trust examples.
 
-    5. **Recalculate the temperature curve** if pulse count or start/end temperatures change. Use the formula from coffee-theory.md.
+    6. **Show the specific change**: display the current value and the proposed new value.
+
+    7. **Recalculate the temperature curve** if temperatures change. Keep the curve flat or near-flat (0-3 C max decline).
     </If>
 
     <If when="=diagnosis='perfect'">
     3. **No adjustment needed.** The profile is dialed in. Log the success.
     </If>
 
-    6. **Save to brew log**: Append an entry to brew-log.md with the date, coffee name, profile used, tasting notes, diagnosis, and any adjustment made.
+    8. **Update the profile JSON**: Modify the profile file in profiles/ with the new values. Add a note to the meta.notes array with today's date, the tasting feedback, and what was changed.
+
+    9. **Update the brewer**: If uploading, first delete the old profile (by name) then upload the new one using push_profile.py. Note: the API does not support in-place updates, so delete + recreate is required.
   </Constraints>
 
   <If when="=AND(NOT(diagnosis='perfect'), autoUpload)">
     <Constraint>
-      After showing the adjustment, immediately write a script to tmp/ and execute it to update the profile on the brewer. Use the standard connection pattern from test_connection.py.
+      After updating the profile JSON, upload it:
+      1. Delete the old profile from the brewer (write a tmp/ script to find and delete by title)
+      2. Upload the new one: python3 push_profile.py profiles/FILENAME.json
     </Constraint>
   </If>
 
   <If when="=AND(NOT(diagnosis='perfect'), NOT(autoUpload))">
     <Constraint>
-      After showing the adjustment, ask if the user wants to upload the updated profile to the brewer.
+      After updating the profile JSON, ask if the user wants to upload the updated profile.
     </Constraint>
   </If>
 
   <Format>
     Structure your response as:
-    1. Current profile summary (fetched from brewer)
+    1. Current profile summary (from profiles/ JSON file)
     2. Tasting notes summary
     3. Diagnosis (which extraction zone, with reasoning)
     <If when="=NOT(diagnosis='perfect')">
-    4. Recommended adjustment (one change, current -> proposed)
-    5. Updated profile with recalculated temperature curve
+    4. Similar examples for reference
+    5. Recommended adjustment (one change, current -> proposed)
+    6. Updated profile saved to profiles/
     </If>
-    6. Brew log entry appended to brew-log.md
+    7. Notes added to meta.notes in the profile JSON
   </Format>
 
   <EdgeCases>
-    <When condition="the profile name doesn't match any profile on the brewer"
+    <When condition="no matching profile found in profiles/ or on the brewer"
           then="list all available profiles and ask the user to pick one" />
     <When condition="the recommended temperature adjustment would exceed 99 C"
           then="cap at 99 C and try the next adjustment in the priority order instead" />
@@ -115,15 +124,18 @@
           then="cap at 50 C and try the next adjustment in the priority order instead" />
     <When condition="the profile only has 1 pulse and the recommendation is to remove a pulse"
           then="skip to the next adjustment in the priority order" />
+    <When condition="the profile already has a steep decline (>3 C) and the diagnosis is under-extracted"
+          then="flatten the curve first before trying other adjustments" />
   </EdgeCases>
 
   <SuccessCriteria>
-    <Criterion>Current profile is fetched from the brewer before proposing changes</Criterion>
+    <Criterion>Current profile is loaded from profiles/ JSON before proposing changes</Criterion>
     <Criterion>Diagnosis follows the coffee-theory.md taste diagnostic exactly</Criterion>
     <Criterion>Only ONE adjustment is recommended at a time</Criterion>
     <Criterion>Adjustment follows the priority order from the theory</Criterion>
-    <Criterion>Temperature curve is recalculated correctly if changed</Criterion>
-    <Criterion>Tasting notes are logged to brew-log.md with date</Criterion>
+    <Criterion>Temperature curve stays flat or near-flat (0-3 C max decline)</Criterion>
+    <Criterion>Similar examples are checked for sanity</Criterion>
+    <Criterion>Profile JSON is updated in profiles/ with notes</Criterion>
   </SuccessCriteria>
 
 </Prompt>
