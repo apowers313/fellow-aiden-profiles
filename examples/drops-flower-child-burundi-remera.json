@@ -1,0 +1,56 @@
+{
+  "id": "d98",
+  "profileType": 0,
+  "title": "Flower Child, Burundi Remera",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 60,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 5,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    99,
+    99,
+    99,
+    99,
+    99
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    99,
+    99,
+    99,
+    99,
+    99
+  ],
+  "overallTemperature": 99,
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Flower Child Coffee",
+      "name": "Burundi Remera",
+      "origin": "Burundi, Kayanza",
+      "altitude": "1850-2100m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Red Bourbon"
+      ],
+      "tastingNotes": [
+        "mixed berries",
+        "oolong tea",
+        "sweet cherries",
+        "whipped cream",
+        "pink lady apple"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

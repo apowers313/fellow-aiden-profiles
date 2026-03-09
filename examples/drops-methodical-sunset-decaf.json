@@ -1,0 +1,57 @@
+{
+  "profileType": 0,
+  "title": "Methodical, Sunset Decaf",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    95,
+    95,
+    95,
+    95
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 25,
+  "batchPulseTemperatures": [
+    95,
+    95,
+    95,
+    95,
+    95
+  ],
+  "overallTemperature": 95,
+  "meta": {
+    "source": "https://brew.link/p/b7g6",
+    "creator": "Fellow Drops / Methodical Coffee",
+    "beanTarget": "Methodical Coffee Sunset Decaf",
+    "notes": "Decaf profile. Flat 95C across all pulses. 4 SS pulses, 5 batch pulses.",
+    "brewLink": "https://brew.link/p/b7g6",
+    "bean": {
+      "roaster": "Methodical Coffee",
+      "name": "Sunset Decaf",
+      "origin": "Colombia, Narino (La Union)",
+      "altitude": "1800-2220m",
+      "processing": "washed, EA decaf",
+      "roastLevel": "medium",
+      "varietals": [
+        "Castillo",
+        "Caturra",
+        "Colombia"
+      ],
+      "tastingNotes": [
+        "citrus",
+        "brown sugar",
+        "chocolate"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

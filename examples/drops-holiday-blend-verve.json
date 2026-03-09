@@ -1,0 +1,48 @@
+{
+  "profileType": 0,
+  "title": "Holiday Blend Verve",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 1,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93
+  ],
+  "overallTemperature": 93,
+  "meta": {
+    "source": "https://brew.link/p/OC2y",
+    "creator": "Fellow Drops / Verve Coffee Roasters",
+    "beanTarget": "Verve Coffee Roasters Holiday Blend",
+    "notes": "Holiday seasonal blend from Verve. Simple 1-pulse profile at 93C.",
+    "brewLink": "https://brew.link/p/OC2y",
+    "bean": {
+      "roaster": "Verve Coffee Roasters",
+      "name": "Holiday Blend",
+      "origin": "Ethiopia/Colombia/India blend",
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": [
+        "dried pear",
+        "hot chocolate",
+        "baking spices",
+        "nutmeg",
+        "cherry"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "d97",
+  "profileType": 0,
+  "title": "Koppi, Colombia Finca la Fuente",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    99,
+    99,
+    99,
+    99
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 35,
+  "batchPulseTemperatures": [
+    99,
+    99,
+    99,
+    99,
+    99
+  ],
+  "overallTemperature": 99,
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Koppi",
+      "name": "Colombia Finca la Fuente",
+      "origin": "Colombia, Huila (Tarqui)",
+      "altitude": "1825-2000m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Pink Bourbon"
+      ],
+      "tastingNotes": [
+        "red berries",
+        "mango",
+        "lychee"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

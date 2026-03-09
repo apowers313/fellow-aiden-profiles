@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "April, Ethiopia Regessa",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "overallTemperature": 96,
+  "meta": {
+    "source": "https://brew.link/p/nX77",
+    "creator": "Fellow Drops / April Coffee Roasters",
+    "beanTarget": "April Coffee Ethiopia Regessa",
+    "notes": "From April Coffee (Copenhagen). Flat 96C profile, 45s bloom, ratio 1:16.5.",
+    "brewLink": "https://brew.link/p/nX77",
+    "bean": {
+      "roaster": "April Coffee Roasters",
+      "name": "Ethiopia Regessa",
+      "origin": "Ethiopia, Sidama, Bombe Village, Bensa",
+      "altitude": "2270m",
+      "processing": "natural",
+      "roastLevel": null,
+      "varietals": [
+        "Krume 74158"
+      ],
+      "tastingNotes": [
+        "red fruit",
+        "florals",
+        "candied citrus"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

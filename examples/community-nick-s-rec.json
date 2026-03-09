@@ -1,0 +1,47 @@
+{
+  "profileType": 0,
+  "title": "Nick's rec",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 120,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 15,
+  "ssPulseTemperatures": [
+    96,
+    96
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94,
+    92,
+    90,
+    88,
+    86
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/bFUU",
+    "creator": "Unknown (Nick)",
+    "beanTarget": "General purpose",
+    "notes": "Interesting profile with very long 120s bloom and aggressive declining batch temps (94->86C). 5 batch pulses.",
+    "brewLink": "https://brew.link/p/bFUU",
+    "bean": {
+      "roaster": null,
+      "name": "Nick's Rec",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "brew-link",
+    "trustLevel": "medium",
+    "originNote": "Shared via brew.link; creator may be roaster or community member"
+  }
+}

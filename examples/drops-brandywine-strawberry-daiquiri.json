@@ -1,0 +1,52 @@
+{
+  "id": "d102",
+  "profileType": 0,
+  "title": "Brandywine, Strawberry Daiquiri",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    89,
+    87,
+    85
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    89,
+    87,
+    85,
+    84
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Brandywine Coffee Roasters",
+      "name": "Strawberry Daiquiri",
+      "origin": "Colombia",
+      "altitude": null,
+      "processing": "co-ferment",
+      "roastLevel": "light",
+      "varietals": [
+        "Catiope",
+        "Purple Caturra",
+        "Castillo"
+      ],
+      "tastingNotes": [
+        "strawberry",
+        "sweet lime",
+        "mango"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

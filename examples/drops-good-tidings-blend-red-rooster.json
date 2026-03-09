@@ -1,0 +1,50 @@
+{
+  "profileType": 0,
+  "title": "Good Tidings Blend Red Rooster",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    95,
+    95,
+    93.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/bcX9",
+    "creator": "Fellow Drops / Red Rooster Coffee",
+    "beanTarget": "Red Rooster Coffee Good Tidings Blend",
+    "notes": "Holiday blend from Red Rooster Coffee. Slight decline on last pulse.",
+    "brewLink": "https://brew.link/p/bcX9",
+    "bean": {
+      "roaster": "Red Rooster Coffee",
+      "name": "Good Tidings Blend",
+      "origin": "Blend (Colombia, Ethiopia)",
+      "altitude": null,
+      "processing": "natural / washed / honey blend",
+      "roastLevel": "light",
+      "varietals": null,
+      "tastingNotes": [
+        "sugared violets",
+        "raspberry",
+        "peach ring candy",
+        "hazelnut",
+        "chocolate"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

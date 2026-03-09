@@ -1,0 +1,46 @@
+{
+  "id": "p6",
+  "profileType": 0,
+  "title": "Sightglass Banner Dark",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 30,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 24,
+  "ssPulseTemperatures": [
+    94.5,
+    93.5,
+    93.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94.5
+  ],
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "meta": {
+    "bean": {
+      "roaster": "Sightglass Coffee",
+      "name": "Banner Dark",
+      "origin": "Central & South America (blend)",
+      "altitude": null,
+      "processing": "washed",
+      "roastLevel": "dark",
+      "varietals": null,
+      "tastingNotes": [
+        "dark chocolate",
+        "brown sugar",
+        "vanilla",
+        "maple"
+      ]
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "profileType": 0,
+  "title": "Burundi Heza + Bukeye SEY",
+  "ratio": 18,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 40,
+  "bloomTemperature": 97,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    97,
+    97,
+    97
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 35,
+  "batchPulseTemperatures": [
+    97,
+    97,
+    97
+  ],
+  "overallTemperature": 97,
+  "meta": {
+    "source": "https://brew.link/p/mxdr",
+    "creator": "Fellow Drops / SEY Coffee",
+    "beanTarget": "SEY Coffee Burundi Heza + Bukeye (washed)",
+    "notes": "Linked from the Fellow Washed Aiden Brew Guide page. High temp flat profile at 97C, ratio 1:18.",
+    "brewLink": "https://brew.link/p/mxdr",
+    "bean": {
+      "roaster": "SEY Coffee",
+      "name": "Burundi Heza + Bukeye",
+      "origin": "Burundi, Kayanza / Muramvya",
+      "altitude": "1800-2200m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Red Bourbon",
+        "Mibirizi"
+      ],
+      "tastingNotes": [
+        "plum",
+        "blood orange",
+        "Earl Grey",
+        "red tea",
+        "currant",
+        "clove"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

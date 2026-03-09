@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "HEX, Ture Waji Bookisa Natural",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 98,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    98,
+    93.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 20,
+  "batchPulseTemperatures": [
+    98,
+    98,
+    93.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/XNFe",
+    "creator": "Fellow Drops / HEX Coffee Roasters",
+    "beanTarget": "HEX Coffee Roasters Ture Waji Bookisa Natural (Ethiopia)",
+    "notes": "Ethiopian natural. Hot 98C bloom, then split pulses (98 then 93.5C). 45s bloom.",
+    "brewLink": "https://brew.link/p/XNFe",
+    "bean": {
+      "roaster": "HEX Coffee Roasters",
+      "name": "Ture Waji Bookisa Natural",
+      "origin": "Ethiopia, Guji",
+      "altitude": "2100-2350m",
+      "processing": "natural",
+      "roastLevel": "light",
+      "varietals": [
+        "JARC 74110",
+        "JARC 74112"
+      ],
+      "tastingNotes": [
+        "strawberry",
+        "sweet citrus",
+        "white chocolate"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

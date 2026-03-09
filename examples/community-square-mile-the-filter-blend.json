@@ -1,0 +1,50 @@
+{
+  "profileType": 0,
+  "title": "Square Mile: The Filter Blend",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 98,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 15,
+  "ssPulseTemperatures": [
+    98,
+    98
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 25,
+  "batchPulseTemperatures": [
+    98,
+    98,
+    98,
+    94
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/C6tX",
+    "creator": "Unknown / Square Mile Coffee Roasters",
+    "beanTarget": "Square Mile Coffee Roasters The Filter Blend",
+    "notes": "UK roaster Square Mile. Hot 98C profile, 45s bloom. Batch pulse 4 drops to 94C.",
+    "brewLink": "https://brew.link/p/C6tX",
+    "bean": {
+      "roaster": "Square Mile Coffee Roasters",
+      "name": "The Filter Blend",
+      "origin": "Blend (seasonal, varies)",
+      "altitude": null,
+      "processing": "washed",
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": [
+        "blackberry",
+        "apple",
+        "caramel"
+      ]
+    },
+    "origin": "brew-link",
+    "trustLevel": "medium",
+    "originNote": "Shared via brew.link; creator may be roaster or community member"
+  }
+}

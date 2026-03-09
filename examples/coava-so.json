@@ -1,0 +1,44 @@
+{
+  "id": "p0",
+  "profileType": 0,
+  "title": "Coava so",
+  "ratio": 14.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    91.11,
+    87.77,
+    84.44
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 45,
+  "batchPulseTemperatures": [
+    85,
+    79.44
+  ],
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "lastGBQuantity": 750,
+  "lastUsedTime": 1741272877,
+  "meta": {
+    "bean": {
+      "roaster": "Coava Coffee Roasters",
+      "name": "Single Origin",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

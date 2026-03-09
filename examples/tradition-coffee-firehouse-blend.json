@@ -1,0 +1,46 @@
+{
+  "profileType": 0,
+  "title": "Tradition Coffee Roasters - Firehouse Blend",
+  "ratio": 18,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 94,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    94,
+    94,
+    94
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94
+  ],
+  "overallTemperature": 94,
+  "meta": {
+    "source": "Tradition Coffee Roasters blog",
+    "url": "https://traditioncoffeeroasters.com/blogs/coffee-collective/brew-like-a-barista-at-home-aiden-brewing-profiles",
+    "notes": "Modified Fellow default from 205F to 201F for cleaner, less bitter cup. Ratio 1:18. Grind 7.5 on Ode 2.",
+    "bean": {
+      "roaster": "Tradition Coffee Roasters",
+      "name": "Firehouse Blend",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "medium-dark",
+      "varietals": null,
+      "tastingNotes": [
+        "caramelized sugar",
+        "cocoa",
+        "smokiness"
+      ]
+    },
+    "origin": "roaster-blog",
+    "trustLevel": "medium",
+    "originNote": "Published on roaster's blog"
+  }
+}

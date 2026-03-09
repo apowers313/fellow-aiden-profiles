@@ -1,0 +1,55 @@
+{
+  "id": "p8",
+  "profileType": 0,
+  "title": "Red Rooster, Nicaragua Prodecoop Dark Roast",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    85,
+    85,
+    85
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    85,
+    85,
+    85
+  ],
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "lastGBQuantity": 1350,
+  "lastUsedTime": 1772807580,
+  "meta": {
+    "bean": {
+      "roaster": "Red Rooster Coffee",
+      "name": "Nicaragua Prodecoop Dark Roast",
+      "origin": "Nicaragua, Segovia (Palacaguina)",
+      "altitude": "1250-1350m",
+      "processing": "washed",
+      "roastLevel": "dark",
+      "varietals": [
+        "Bourbon",
+        "Caturra",
+        "Typica",
+        "Catimor"
+      ],
+      "tastingNotes": [
+        "dark chocolate",
+        "cocoa",
+        "black cherry",
+        "brown sugar"
+      ]
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

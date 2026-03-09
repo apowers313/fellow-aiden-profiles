@@ -1,0 +1,48 @@
+{
+  "profileType": 0,
+  "title": "Natural Onyx Advent 2025",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 30,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93,
+    93,
+    89,
+    89
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93,
+    93,
+    87.5,
+    87.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/7Bht",
+    "creator": "Fellow / Onyx Coffee Lab",
+    "beanTarget": "Natural process coffees (Onyx Advent 2025: Ethiopia Shakiso, Costa Rica Las Lajas, Ethiopia Bombe, etc.)",
+    "notes": "Onyx Advent Calendar 2025 natural process profile. For rich, fruity notes.",
+    "brewLink": "https://brew.link/p/7Bht",
+    "bean": {
+      "roaster": "Onyx Coffee Lab",
+      "name": "Natural Onyx Advent 2025",
+      "origin": null,
+      "altitude": null,
+      "processing": "natural",
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "roaster",
+    "trustLevel": "high",
+    "originNote": "Created by Onyx Coffee Lab for their Advent Calendar"
+  }
+}

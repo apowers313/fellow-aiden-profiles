@@ -1,0 +1,47 @@
+{
+  "profileType": 0,
+  "title": "Decaf & Medium",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 92.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 25,
+  "ssPulseTemperatures": [
+    90,
+    88,
+    86.5,
+    85
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 35,
+  "batchPulseTemperatures": [
+    90,
+    87.5,
+    86
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/NHrD",
+    "creator": "Coffee Chronicler",
+    "beanTarget": "Medium roast and decaf coffees",
+    "notes": "Medium roast and decaf recipe. Strong declining temperature profile across all pulses.",
+    "brewLink": "https://brew.link/p/NHrD",
+    "bean": {
+      "roaster": null,
+      "name": "Decaf & Medium",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "reviewer",
+    "trustLevel": "medium",
+    "originNote": "Created by coffee reviewer Coffee Chronicler"
+  }
+}

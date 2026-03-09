@@ -1,0 +1,51 @@
+{
+  "id": "p3",
+  "profileType": 0,
+  "title": "Armando Leivas Dark Roast",
+  "ratio": 14,
+  "bloomEnabled": true,
+  "bloomRatio": 1.5,
+  "bloomDuration": 25,
+  "bloomTemperature": 88,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    90.5,
+    90.5,
+    87.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    90.5,
+    90.5,
+    87.5
+  ],
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "lastGBQuantity": 975,
+  "lastUsedTime": 1744032726,
+  "meta": {
+    "bean": {
+      "roaster": "KOS Coffee",
+      "name": "Armando Leivas Guatemala Dark Roast",
+      "origin": "Guatemala, Nuevo Oriente, La Union Zacapa",
+      "altitude": "1500m",
+      "processing": "washed",
+      "roastLevel": "dark",
+      "varietals": [
+        "Caturra"
+      ],
+      "tastingNotes": [
+        "dark chocolate",
+        "creamy",
+        "caramel"
+      ]
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "profileType": 0,
+  "title": "Methodical, Oscuro Dark Roast",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 92.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    92,
+    92,
+    92
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    92,
+    92,
+    92
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/7Mrr",
+    "creator": "Fellow Drops / Methodical Coffee",
+    "beanTarget": "Methodical Coffee Oscuro Dark Roast",
+    "notes": "Dark roast profile. Lower ratio 1:15, flat 92C pulses, low 2x bloom ratio.",
+    "brewLink": "https://brew.link/p/7Mrr",
+    "bean": {
+      "roaster": "Methodical Coffee",
+      "name": "Oscuro",
+      "origin": "Brazil, Sao Paulo/Parana",
+      "altitude": "800-1100m",
+      "processing": "natural",
+      "roastLevel": "dark",
+      "varietals": [
+        "Mundo Novo",
+        "Catuai"
+      ],
+      "tastingNotes": [
+        "dark chocolate",
+        "brown sugar",
+        "molasses"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

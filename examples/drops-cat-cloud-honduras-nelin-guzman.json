@@ -1,0 +1,50 @@
+{
+  "id": "d99",
+  "profileType": 0,
+  "title": "Cat & Cloud, Honduras Nelin Guzman",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 96.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    98,
+    96.5,
+    96.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    98,
+    96.5
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Cat & Cloud",
+      "name": "Honduras Nelin Guzman Anaerobic Natural",
+      "origin": "Honduras, Santa Barbara",
+      "altitude": "1425m",
+      "processing": "anaerobic natural",
+      "roastLevel": "light",
+      "varietals": [
+        "Parainema"
+      ],
+      "tastingNotes": [
+        "cherry",
+        "pineapple",
+        "caramel",
+        "sage",
+        "peppercorn"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

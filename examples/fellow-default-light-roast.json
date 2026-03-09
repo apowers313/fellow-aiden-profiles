@@ -1,0 +1,42 @@
+{
+  "id": "plocal0",
+  "profileType": 0,
+  "title": "Light Roast",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    99,
+    99,
+    99
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulseTemperatures": [
+    99
+  ],
+  "overallTemperature": 99,
+  "isDefaultProfile": true,
+  "folder": "Fellow",
+  "duration": 60,
+  "meta": {
+    "bean": {
+      "roaster": "Fellow",
+      "name": "Light Roast (Factory Default)",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "light",
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "fellow-default",
+    "trustLevel": "high",
+    "originNote": "Factory default profile created by Fellow's in-house Q Graders"
+  }
+}

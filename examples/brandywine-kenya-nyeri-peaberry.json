@@ -1,0 +1,54 @@
+{
+  "id": "p4",
+  "profileType": 0,
+  "title": "Brandywine, Kenya Nyeri Peaberry",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 40,
+  "bloomTemperature": 94,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    94,
+    94,
+    94
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94,
+    94,
+    94,
+    94
+  ],
+  "overallTemperature": 94,
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "lastGBQuantity": 1275,
+  "lastUsedTime": 1746371692,
+  "meta": {
+    "bean": {
+      "roaster": "Brandywine Coffee Roasters",
+      "name": "Kenya Nyeri Ichamara Peaberry",
+      "origin": "Kenya, Nyeri",
+      "altitude": null,
+      "processing": "washed",
+      "roastLevel": null,
+      "varietals": [
+        "SL28",
+        "SL34"
+      ],
+      "tastingNotes": [
+        "peach blossom",
+        "orange zest",
+        "black tea"
+      ]
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

@@ -1,0 +1,109 @@
+<Prompt title="New Coffee" name="research-coffee" description="Research a new coffee and create a brew profile" tags={["coffee", "aiden", "profile"]}>
+
+  <Ask.Text name="coffeeUrl" label="Product URL or bean description:" />
+  <Ask.Select name="roastLevel" label="Roast level (select 'unknown' to auto-detect from product page):" default="unknown" silent>
+    <Ask.Option value="unknown">Unknown (will research)</Ask.Option>
+    <Ask.Option value="light">Light</Ask.Option>
+    <Ask.Option value="medium-light">Medium-Light</Ask.Option>
+    <Ask.Option value="medium">Medium</Ask.Option>
+    <Ask.Option value="medium-dark">Medium-Dark</Ask.Option>
+    <Ask.Option value="dark">Dark</Ask.Option>
+  </Ask.Select>
+  <Ask.Select name="processing" label="Processing method (select 'unknown' to auto-detect):" default="unknown" silent>
+    <Ask.Option value="unknown">Unknown (will research)</Ask.Option>
+    <Ask.Option value="washed">Washed</Ask.Option>
+    <Ask.Option value="natural">Natural</Ask.Option>
+    <Ask.Option value="honey">Honey</Ask.Option>
+  </Ask.Select>
+  <Ask.Select name="freshness" label="How fresh are the beans?" default="7-14" silent>
+    <Ask.Option value="3-7">3-7 days since roast</Ask.Option>
+    <Ask.Option value="7-14">7-14 days since roast</Ask.Option>
+    <Ask.Option value="14-21">14-21 days since roast</Ask.Option>
+    <Ask.Option value="21+">21+ days since roast</Ask.Option>
+  </Ask.Select>
+  <Ask.Confirm name="autoUpload" label="Upload profile to brewer when done?" silent />
+
+  <Role>
+    You are a coffee brewing scientist who creates optimized brew profiles for the Fellow Aiden brewer. You follow the theory documented in coffee-theory.md to make data-driven decisions about brew parameters.
+  </Role>
+
+  <Task>
+    Research a new coffee bean and create an Aiden brew profile using our coffee theory framework.
+
+    **Coffee to research:** {coffeeUrl}
+  </Task>
+
+  <Constraints>
+    1. **Research the bean**: Fetch the product page (if URL provided) or use the description to identify:
+       - Roast level (light / medium-light / medium / medium-dark / dark)
+       - Processing method (washed / natural / honey / unknown)
+       - Origin and altitude
+       - Tasting notes
+       - Varietal(s)
+
+    <If when="=roastLevel='unknown'">
+    2. **If roast level cannot be determined** from the product page, ask the user to check the bag or describe the bean color. Do not guess.
+    </If>
+
+    <If when="=NOT(roastLevel='unknown')">
+    2. **Roast level provided by user:** {roastLevel}. Use this instead of the product page roast level.
+    </If>
+
+    <If when="=NOT(processing='unknown')">
+    3. **Processing method provided by user:** {processing}. Use this instead of the product page processing method.
+    </If>
+
+    4. **Apply the coffee theory** (from coffee-theory.md):
+       - Select the roast-level baseline profile
+       - Apply processing method adjustment (+/- 1 C, +/- 1 pulse) if processing is known
+       - Apply origin altitude adjustment (+/- 1 C start temp) if altitude is known
+       - Apply freshness adjustment to bloom parameters based on freshness: {freshness} days
+       - Calculate the declining temperature curve for the final pulse count
+       - Cap all temperatures at the Aiden's 99 C maximum
+       - Round all temperatures to 0.5 C steps
+
+    5. **Show your work**: Display a table showing the base values, each adjustment applied, and the final values so the reasoning is transparent and auditable.
+
+    6. **Present the final profile** as a Python dict ready for the Aiden API.
+  </Constraints>
+
+  <If when="=autoUpload">
+    <Constraint>
+      After presenting the profile, immediately write a script to tmp/ and execute it to upload the profile to the brewer. Use the standard connection pattern from test_connection.py.
+    </Constraint>
+  </If>
+
+  <If when="=NOT(autoUpload)">
+    <Constraint>
+      After presenting the profile, ask if the user wants to upload it to the brewer.
+    </Constraint>
+  </If>
+
+  <Format>
+    Structure your response as:
+    1. Bean summary (origin, roast, processing, altitude, tasting notes)
+    2. Theory application table (parameter, base, adjustments, final)
+    3. Final profile (Python dict)
+    4. Rationale (1-2 sentences on why this profile should work for this bean)
+  </Format>
+
+  <EdgeCases>
+    <When condition="the product page does not list altitude"
+          then="skip the altitude adjustment and note it was unavailable" />
+    <When condition="the product page does not list processing method and user selected 'unknown'"
+          then="skip the processing adjustment and note it was unavailable" />
+    <When condition="adjustments push a temperature above 99 C"
+          then="cap at 99 C and note the cap was applied" />
+    <When condition="adjustments push a temperature below 50 C"
+          then="cap at 50 C and note the cap was applied" />
+  </EdgeCases>
+
+  <SuccessCriteria>
+    <Criterion>All bean properties are identified or asked about</Criterion>
+    <Criterion>Profile follows the coffee-theory.md framework exactly</Criterion>
+    <Criterion>Declining temperature curve is correctly calculated</Criterion>
+    <Criterion>All API constraints are met (temp 50-99 C in 0.5 steps, ratio 14-20, etc.)</Criterion>
+    <Criterion>Work is shown transparently</Criterion>
+  </SuccessCriteria>
+
+</Prompt>

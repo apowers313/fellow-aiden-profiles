@@ -1,0 +1,49 @@
+{
+  "profileType": 0,
+  "title": "Onyx, Monarch",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    93,
+    89,
+    89
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/5VPP",
+    "creator": "Fellow Drops / Onyx Coffee Lab",
+    "beanTarget": "Onyx Coffee Lab Monarch blend",
+    "notes": "Onyx Monarch blend. SS pulses drop from 93 to 89C.",
+    "brewLink": "https://brew.link/p/5VPP",
+    "bean": {
+      "roaster": "Onyx Coffee Lab",
+      "name": "Monarch",
+      "origin": "Colombia/Ethiopia blend",
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "medium-dark",
+      "varietals": null,
+      "tastingNotes": [
+        "dark chocolate",
+        "red wine",
+        "molasses",
+        "orange peel"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "profileType": 0,
+  "title": "Ratnagiri Rosewater Driftaway",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 94,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    94,
+    94,
+    93
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94,
+    94,
+    93
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/MsI5",
+    "creator": "Fellow Drops / Driftaway Coffee",
+    "beanTarget": "Driftaway Coffee Ratnagiri Rosewater (India)",
+    "notes": "Indian coffee from Driftaway. Moderate 94C with slight decline on pulse 3.",
+    "brewLink": "https://brew.link/p/MsI5",
+    "bean": {
+      "roaster": "Driftaway Coffee",
+      "name": "Ratnagiri Rosewater",
+      "origin": "India, Karnataka (Chikmagalur)",
+      "altitude": "1375m",
+      "processing": "anaerobic (72-hour symbiotic fermentation)",
+      "roastLevel": "light",
+      "varietals": [
+        "Catuai"
+      ],
+      "tastingNotes": [
+        "rose",
+        "lavender",
+        "dried lime",
+        "toffee",
+        "wildflower honey",
+        "plum"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

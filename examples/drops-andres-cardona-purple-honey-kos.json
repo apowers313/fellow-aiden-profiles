@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Andres Cardona Purple Honey KOS",
+  "ratio": 14.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 89,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    92.5,
+    92.5,
+    90.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    92.5,
+    91.5,
+    91
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/8bA6",
+    "creator": "Fellow Drops / KOS Coffee",
+    "beanTarget": "KOS Coffee Andres Cardona Purple Honey",
+    "notes": "Honey process Colombian. Low bloom temp (89C) then higher pulses (92.5C). Ratio 1:14.5.",
+    "brewLink": "https://brew.link/p/8bA6",
+    "bean": {
+      "roaster": "KOS Coffee",
+      "name": "Andres Cardona Purple Honey",
+      "origin": "Colombia, Antioquia, Santa Barbara",
+      "altitude": null,
+      "processing": "honey",
+      "roastLevel": null,
+      "varietals": [
+        "Castillo"
+      ],
+      "tastingNotes": [
+        "blueberry",
+        "grape",
+        "cacao nibs"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

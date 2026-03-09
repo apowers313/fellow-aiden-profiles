@@ -1,0 +1,60 @@
+{
+  "profileType": 0,
+  "title": "Wonderstate Coffee - Peru San Fernando",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 40,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 10,
+  "ssPulseTemperatures": [
+    95,
+    94.44,
+    93.88,
+    93.33
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 6,
+  "batchPulsesInterval": 12,
+  "batchPulseTemperatures": [
+    95,
+    94.44,
+    93.88,
+    93.33,
+    92.77,
+    92.22
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/dRw6",
+    "creator": "Fellow Drops / Wonderstate Coffee",
+    "beanTarget": "Wonderstate Coffee Peru San Fernando",
+    "notes": "Unique profile with very short 10s SS pulse interval and 6 batch pulses at 12s. Gradual 0.5C decline per pulse.",
+    "brewLink": "https://brew.link/p/dRw6",
+    "bean": {
+      "roaster": "Wonderstate Coffee",
+      "name": "Peru San Fernando",
+      "origin": "Peru, Cusco (Inkawasi, La Convencion)",
+      "altitude": "2100-2400m",
+      "processing": "washed",
+      "roastLevel": "medium",
+      "varietals": [
+        "Bourbon",
+        "Typica",
+        "Caturra"
+      ],
+      "tastingNotes": [
+        "roasted almond",
+        "nougat",
+        "maple",
+        "fudge",
+        "citrus"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

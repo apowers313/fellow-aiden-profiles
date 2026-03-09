@@ -1,0 +1,50 @@
+{
+  "id": "d91",
+  "profileType": 0,
+  "title": "Bean & Bean, Gissell Garrido Red Catuai",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    91,
+    91,
+    91
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    91,
+    91,
+    91,
+    91
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Bean & Bean Coffee Roasters",
+      "name": "Panama Gissell Garrido Red Catuai",
+      "origin": "Panama, Boquete, Chiriqui",
+      "altitude": "1500-1750m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Red Catuai"
+      ],
+      "tastingNotes": [
+        "Nutella",
+        "soft florals",
+        "gentle sweetness"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "profileType": 0,
+  "title": "ONA, Ethiopia Sidamo Bensa",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 94,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    92,
+    91,
+    90
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    92,
+    91,
+    90,
+    90
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/cQKs",
+    "creator": "Fellow Drops / ONA Coffee",
+    "beanTarget": "ONA Coffee Ethiopia Sidamo Bensa",
+    "notes": "Ethiopian from ONA Coffee. Declining from 94C bloom to 90C pulses.",
+    "brewLink": "https://brew.link/p/cQKs",
+    "bean": {
+      "roaster": "ONA Coffee",
+      "name": "Ethiopia Sidamo Bensa",
+      "origin": "Ethiopia, Sidamo (Bensa)",
+      "altitude": "1800-2300m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Ethiopian Heirloom"
+      ],
+      "tastingNotes": [
+        "white florals",
+        "stone fruit",
+        "chocolate"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

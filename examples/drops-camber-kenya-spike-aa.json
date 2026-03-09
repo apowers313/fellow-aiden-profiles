@@ -1,0 +1,57 @@
+{
+  "profileType": 0,
+  "title": "Camber, Kenya Spike AA",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 90,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    89,
+    88,
+    87
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 23,
+  "batchPulseTemperatures": [
+    89,
+    88,
+    87,
+    86,
+    85
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/2cyQ",
+    "creator": "Fellow Drops / Camber Coffee",
+    "beanTarget": "Camber Coffee Kenya Spike AA",
+    "notes": "Kenyan AA from Camber. Low-temp profile starting at 90C bloom, declining to 85C. 5 batch pulses.",
+    "brewLink": "https://brew.link/p/2cyQ",
+    "bean": {
+      "roaster": "Camber Coffee",
+      "name": "Kenya Spike AA",
+      "origin": "Kenya, Kiambu",
+      "altitude": "1630m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "SL28",
+        "SL34"
+      ],
+      "tastingNotes": [
+        "blood orange",
+        "tamarind",
+        "white grape",
+        "maple",
+        "butterscotch"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

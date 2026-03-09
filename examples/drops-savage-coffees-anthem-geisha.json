@@ -1,0 +1,54 @@
+{
+  "profileType": 0,
+  "title": "Savage Coffees, Anthem Geisha",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 40,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93,
+    93,
+    91
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 4,
+  "batchPulsesInterval": 35,
+  "batchPulseTemperatures": [
+    93,
+    93,
+    92,
+    91
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/G3rt",
+    "creator": "Fellow Drops / Savage Coffees (Anthem)",
+    "beanTarget": "Savage Coffees Anthem Natural Geisha",
+    "notes": "Geisha variety. Moderate decline from 93C. 4 batch pulses with longer 35s interval.",
+    "brewLink": "https://brew.link/p/G3rt",
+    "bean": {
+      "roaster": "Savage Coffees",
+      "name": "Anthem Geisha",
+      "origin": "Panama, Boquete / Volcan",
+      "altitude": "1650m",
+      "processing": "natural",
+      "roastLevel": "light",
+      "varietals": [
+        "Geisha"
+      ],
+      "tastingNotes": [
+        "red apple",
+        "jasmine",
+        "cinnamon",
+        "blood orange"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

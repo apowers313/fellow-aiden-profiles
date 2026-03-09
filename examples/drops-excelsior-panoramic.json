@@ -1,0 +1,49 @@
+{
+  "profileType": 0,
+  "title": "Excelsior, Panoramic",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 1.5,
+  "bloomDuration": 30,
+  "bloomTemperature": 92,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    92,
+    92,
+    92
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    92
+  ],
+  "overallTemperature": 92,
+  "meta": {
+    "source": "https://brew.link/p/9CB2",
+    "creator": "Fellow Drops / Excelsior Coffee",
+    "beanTarget": "Excelsior Coffee Panoramic blend",
+    "notes": "Flat 92C profile throughout. Low 1.5x bloom ratio.",
+    "brewLink": "https://brew.link/p/9CB2",
+    "bean": {
+      "roaster": "Excelsior Coffee",
+      "name": "Panoramic",
+      "origin": "Blend (Ethiopia, Colombia, Mexico, Brazil, Yemen)",
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": [
+        "hazelnut wafers",
+        "milk chocolate",
+        "jasmine",
+        "berries"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

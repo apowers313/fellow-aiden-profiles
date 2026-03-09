@@ -1,0 +1,60 @@
+{
+  "profileType": 0,
+  "title": "Organic Ethiopia Danche Wonderstate",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 45,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 7,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    96,
+    95.5,
+    95,
+    94.5,
+    94,
+    93.5,
+    93
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 7,
+  "batchPulsesInterval": 20,
+  "batchPulseTemperatures": [
+    96,
+    95.5,
+    95,
+    94.5,
+    94,
+    93.5,
+    93
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/Zcoi",
+    "creator": "Fellow Drops / Wonderstate Coffee",
+    "beanTarget": "Wonderstate Coffee Organic Ethiopia Danche",
+    "notes": "Unique 7-pulse declining profile from 96C to 93C. Very granular temp control.",
+    "brewLink": "https://brew.link/p/Zcoi",
+    "bean": {
+      "roaster": "Wonderstate Coffee",
+      "name": "Organic Ethiopia Danche",
+      "origin": "Ethiopia, Gedeb (Danche)",
+      "altitude": "2100m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Ethiopian Heirloom"
+      ],
+      "tastingNotes": [
+        "peach",
+        "candied orange",
+        "bergamot"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

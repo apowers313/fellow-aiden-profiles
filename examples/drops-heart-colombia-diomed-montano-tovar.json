@@ -1,0 +1,50 @@
+{
+  "profileType": 0,
+  "title": "Heart, Colombia Diomed Montano Tovar",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    99,
+    99,
+    99
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    99
+  ],
+  "overallTemperature": 99,
+  "meta": {
+    "source": "https://brew.link/p/jgl8",
+    "creator": "Fellow Drops / Heart Coffee Roasters",
+    "beanTarget": "Heart Coffee Colombia Diomed Montano Tovar (x Dandelion Chocolate)",
+    "notes": "Heart x Dandelion collaboration. Very hot 99C flat profile -- the hottest profile found.",
+    "brewLink": "https://brew.link/p/jgl8",
+    "bean": {
+      "roaster": "Heart Coffee Roasters",
+      "name": "Colombia Diomed Montano Tovar",
+      "origin": "Colombia, Huila",
+      "altitude": "1850m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Castillo"
+      ],
+      "tastingNotes": [
+        "blackberry jam",
+        "passion fruit",
+        "almond brittle"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "profileType": 0,
+  "title": "Fellow Washed Coffee Brew Guide",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93.5,
+    92,
+    91,
+    90
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93.5,
+    92,
+    91,
+    90,
+    89
+  ],
+  "meta": {
+    "source": "Fellow Products official brew guide",
+    "url": "https://fellowproducts.com/pages/brew-guides/washed-aiden-brew-guide",
+    "notes": "Original temps given as 205F bloom, 200/198/196/194F pulses. Batch pulse 5 extrapolated.",
+    "bean": {
+      "roaster": "Fellow",
+      "name": "Washed Coffee Brew Guide",
+      "origin": null,
+      "altitude": null,
+      "processing": "washed",
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "fellow-guide",
+    "trustLevel": "high",
+    "originNote": "Official Fellow brew guide"
+  }
+}

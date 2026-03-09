@@ -1,0 +1,41 @@
+{
+  "title": "Brew Commons - Starting Point Ranges",
+  "meta": {
+    "source": "brewcommons.com",
+    "url": "https://brewcommons.com/",
+    "notes": "These are recommended ranges, not specific profiles. Use as reference.",
+    "bean": {
+      "roaster": "Brew Commons",
+      "name": "Starting Point Ranges",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "reference",
+    "trustLevel": "medium",
+    "originNote": "Reference ranges from Brew Commons, not a specific profile"
+  },
+  "lightRoast": {
+    "overallTemperature_C": "96-98",
+    "ratio": "16-17",
+    "bloomRatio": "2.0-3.0",
+    "bloomDuration": "30-60s",
+    "grindSize_Ode2": "3.1-4.0"
+  },
+  "mediumRoast": {
+    "overallTemperature_C": "93-96",
+    "ratio": "15-17",
+    "bloomRatio": "2.0-3.0",
+    "bloomDuration": "30-60s"
+  },
+  "darkRoast": {
+    "overallTemperature_C": "91-93",
+    "ratio": "15-16",
+    "bloomRatio": "2.0-3.0",
+    "bloomDuration": "30-60s",
+    "grindSize_Ode2": "4.2-5.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "plocal3",
+  "profileType": 1,
+  "title": "Cold Brew",
+  "ratio": 14,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 30,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": false,
+  "batchPulsesEnabled": true,
+  "isDefaultProfile": true,
+  "folder": "Fellow",
+  "duration": 1.5,
+  "meta": {
+    "bean": {
+      "roaster": "Fellow",
+      "name": "Cold Brew (Factory Default)",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "fellow-default",
+    "trustLevel": "high",
+    "originNote": "Factory default profile created by Fellow's in-house Q Graders"
+  }
+}

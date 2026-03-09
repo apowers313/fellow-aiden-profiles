@@ -1,0 +1,56 @@
+{
+  "id": "d93",
+  "profileType": 0,
+  "title": "Heart, Colombia Javier Omar de la Rosa",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 45,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    96,
+    93.5,
+    90.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 8,
+  "batchPulsesInterval": 15,
+  "batchPulseTemperatures": [
+    93.5,
+    93,
+    93,
+    92,
+    91.5,
+    91,
+    90.5,
+    90
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Heart Coffee Roasters",
+      "name": "Colombia Javier Omar de la Rosa",
+      "origin": "Colombia, Narino",
+      "altitude": "2200m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Colombia"
+      ],
+      "tastingNotes": [
+        "blackberry",
+        "honey",
+        "elderflower",
+        "apple blossom",
+        "marzipan"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Verve, Sweater Weather",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 35,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "overallTemperature": 96,
+  "meta": {
+    "source": "https://brew.link/p/il5N",
+    "creator": "Fellow Drops / Verve Coffee Roasters",
+    "beanTarget": "Verve Coffee Roasters Sweater Weather blend",
+    "notes": "Seasonal blend from Verve. Flat 96C profile. Lower ratio 1:15.",
+    "brewLink": "https://brew.link/p/il5N",
+    "bean": {
+      "roaster": "Verve Coffee Roasters",
+      "name": "Sweater Weather",
+      "origin": "Ethiopia (Guji) / Colombia / India (Ratnagiri Estate)",
+      "altitude": null,
+      "processing": "washed / natural (blend)",
+      "roastLevel": "medium",
+      "varietals": [
+        "Caturra Chiroso"
+      ],
+      "tastingNotes": [
+        "dried pear",
+        "hot chocolate",
+        "baking spices"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

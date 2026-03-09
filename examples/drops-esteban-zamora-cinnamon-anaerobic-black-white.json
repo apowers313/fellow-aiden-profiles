@@ -1,0 +1,51 @@
+{
+  "profileType": 0,
+  "title": "Esteban Zamora Cinnamon Anaerobic Black & White",
+  "ratio": 14,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 40,
+  "bloomTemperature": 95.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 22,
+  "ssPulseTemperatures": [
+    95.5,
+    95.5,
+    95.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    95.5
+  ],
+  "overallTemperature": 95.5,
+  "meta": {
+    "source": "https://brew.link/p/B56N",
+    "creator": "Fellow Drops / Black & White Coffee Roasters",
+    "beanTarget": "Black & White Coffee Esteban Zamora Cinnamon Anaerobic",
+    "notes": "Cinnamon anaerobic process. Low 1:14 ratio for intense extraction. Flat 95.5C pulse temps.",
+    "brewLink": "https://brew.link/p/B56N",
+    "bean": {
+      "roaster": "Black & White Coffee Roasters",
+      "name": "Esteban Zamora Cinnamon Anaerobic",
+      "origin": "Costa Rica, Tarrazu",
+      "altitude": "1600-2000m",
+      "processing": "cinnamon anaerobic",
+      "roastLevel": "light",
+      "varietals": [
+        "Caturra",
+        "Catuai"
+      ],
+      "tastingNotes": [
+        "baked apple",
+        "blackberry compote",
+        "cinnamon sugar"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

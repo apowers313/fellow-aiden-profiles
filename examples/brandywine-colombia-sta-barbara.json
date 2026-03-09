@@ -1,0 +1,52 @@
+{
+  "id": "p1",
+  "profileType": 0,
+  "title": "Brandywine Colombia Sta Barbara",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 25,
+  "bloomTemperature": 95,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 25,
+  "ssPulseTemperatures": [
+    93.33,
+    92.22,
+    90.55
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94.44,
+    93.33,
+    92.22
+  ],
+  "isDefaultProfile": false,
+  "folder": "Custom",
+  "lastGBQuantity": 1350,
+  "lastUsedTime": 1761831099,
+  "meta": {
+    "bean": {
+      "roaster": "Brandywine Coffee Roasters",
+      "name": "Colombia Santa Barbara Estate",
+      "origin": "Colombia, Antioquia",
+      "altitude": "1400-2000m",
+      "processing": "washed",
+      "roastLevel": null,
+      "varietals": [
+        "Castillo",
+        "Colombia"
+      ],
+      "tastingNotes": [
+        "milk chocolate",
+        "brown sugar",
+        "cherry"
+      ]
+    },
+    "origin": "brewer-custom",
+    "trustLevel": "low",
+    "originNote": "Custom profile found on brewer; unknown origin, may have been manually created or imported"
+  }
+}

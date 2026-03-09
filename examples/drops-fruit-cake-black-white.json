@@ -1,0 +1,48 @@
+{
+  "profileType": 0,
+  "title": "Fruit Cake Black & White",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 60,
+  "bloomTemperature": 88,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 25,
+  "ssPulseTemperatures": [
+    95,
+    93.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 25,
+  "batchPulseTemperatures": [
+    95,
+    93.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/Cfcu",
+    "creator": "Fellow Drops / Black & White Coffee Roasters",
+    "beanTarget": "Black & White Coffee The Future: Fruit Cake",
+    "notes": "Unusual profile: cool 88C bloom then hot 95C pulses. 60s bloom duration.",
+    "brewLink": "https://brew.link/p/Cfcu",
+    "bean": {
+      "roaster": "Black & White Coffee Roasters",
+      "name": "The Future: Fruit Cake",
+      "origin": "Blend (Costa Rica, Colombia, Kenya)",
+      "altitude": null,
+      "processing": "cinnamon anaerobic / washed blend",
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": [
+        "peach cobbler",
+        "berry compote",
+        "cinnamon roll"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

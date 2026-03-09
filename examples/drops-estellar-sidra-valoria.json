@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Estellar, Sidra Valoria",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 40,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    93,
+    92,
+    91
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93,
+    92,
+    91
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/SIrF",
+    "creator": "Fellow Drops / Estellar Coffee",
+    "beanTarget": "Estellar Coffee Sidra Valoria (Colombia)",
+    "notes": "Sidra variety from Colombia. Moderate 93C declining to 91C. 2.5x bloom ratio.",
+    "brewLink": "https://brew.link/p/SIrF",
+    "bean": {
+      "roaster": "Estellar Coffee",
+      "name": "Sidra Valoria",
+      "origin": "Colombia, Oporapa, Huila",
+      "altitude": "1600-1850m",
+      "processing": "anaerobic washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Sidra"
+      ],
+      "tastingNotes": [
+        "passionfruit",
+        "lychee",
+        "honeysuckle"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

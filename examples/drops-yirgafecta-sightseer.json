@@ -1,0 +1,51 @@
+{
+  "profileType": 0,
+  "title": "Yirgafecta! Sightseer",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 60,
+  "bloomTemperature": 95.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    95.5,
+    95.5,
+    95.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    95.5
+  ],
+  "overallTemperature": 95.5,
+  "meta": {
+    "source": "https://brew.link/p/beiv",
+    "creator": "Fellow Drops / Sightseer Coffee",
+    "beanTarget": "Sightseer Coffee Yirgafecta (Ethiopia)",
+    "notes": "Ethiopian single origin from Sightseer. Long 60s bloom, flat 95.5C profile.",
+    "brewLink": "https://brew.link/p/beiv",
+    "bean": {
+      "roaster": "Sightseer Coffee",
+      "name": "Yirgafecta!",
+      "origin": "Ethiopia, Yirgacheffe",
+      "altitude": "1960-2400m",
+      "processing": "washed / natural (blend)",
+      "roastLevel": "medium",
+      "varietals": [
+        "Heirloom"
+      ],
+      "tastingNotes": [
+        "fresh berries",
+        "apricot jam",
+        "chocolate sauce",
+        "silky florals"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

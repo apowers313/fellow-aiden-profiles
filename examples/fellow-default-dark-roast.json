@@ -1,0 +1,41 @@
+{
+  "id": "plocal2",
+  "profileType": 0,
+  "title": "Dark Roast",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 99,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    85,
+    85,
+    85
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulseTemperatures": [
+    85
+  ],
+  "isDefaultProfile": true,
+  "folder": "Fellow",
+  "duration": 60,
+  "meta": {
+    "bean": {
+      "roaster": "Fellow",
+      "name": "Dark Roast (Factory Default)",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "dark",
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "fellow-default",
+    "trustLevel": "high",
+    "originNote": "Factory default profile created by Fellow's in-house Q Graders"
+  }
+}

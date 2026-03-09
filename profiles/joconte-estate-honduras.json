@@ -1,0 +1,40 @@
+{
+  "profileType": 0,
+  "title": "Joconte Estate Honduras",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2.0,
+  "bloomDuration": 30,
+  "bloomTemperature": 97.5,
+  "ssPulsesEnabled": false,
+  "ssPulsesNumber": 1,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [96.0],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 6,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [97.5, 96.5, 95.0, 93.5, 92.5, 91.5],
+  "meta": {
+    "source": "coffee-theory.md framework",
+    "created": "2026-03-08",
+    "bean": {
+      "roaster": "Chocolate Fish Coffee",
+      "name": "Joconte Estate",
+      "origin": "Honduras, San Andres, Lempira",
+      "altitude": "1700m",
+      "processing": "washed",
+      "roastLevel": "medium",
+      "varietals": ["Catuai", "Catimore", "IH90"],
+      "tastingNotes": ["baked apple", "nuanced acidity", "caramel finish"],
+      "url": "https://chocolatefishcoffee.com/joconte-estate-honduras/"
+    },
+    "theory": {
+      "baseline": "medium roast",
+      "adjustments": [
+        "+1 C all temps (washed processing)",
+        "+1 pulse (washed processing)",
+        "+1 C start temp (high altitude >1500m)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "d92",
+  "profileType": 0,
+  "title": "Black & White, Candy Hearts",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 93,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    95,
+    92
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    95,
+    92
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Black & White Coffee Roasters",
+      "name": "Rodrigo Sanchez Candy Hearts",
+      "origin": "Colombia, Huila, San Adolfo",
+      "altitude": "1730m",
+      "processing": "anaerobic co-fermented",
+      "roastLevel": "light",
+      "varietals": [
+        "Bourbon",
+        "Caturra"
+      ],
+      "tastingNotes": [
+        "strawberry",
+        "banana",
+        "pink bubblegum",
+        "raspberry",
+        "cherry"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

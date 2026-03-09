@@ -1,0 +1,55 @@
+{
+  "profileType": 0,
+  "title": "Ilse, Ethiopia Chelbesa",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 60,
+  "bloomTemperature": 97,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 25,
+  "ssPulseTemperatures": [
+    97,
+    97,
+    97
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    97,
+    97,
+    97
+  ],
+  "overallTemperature": 97,
+  "meta": {
+    "source": "https://brew.link/p/AHq2",
+    "creator": "Fellow Drops / Ilse Coffee",
+    "beanTarget": "Ilse Coffee Ethiopia Chelbesa",
+    "notes": "Very hot 97C flat profile. 60s bloom. Ethiopian washed.",
+    "brewLink": "https://brew.link/p/AHq2",
+    "bean": {
+      "roaster": "Ilse Coffee",
+      "name": "Ethiopia Chelbesa",
+      "origin": "Ethiopia, Yirgacheffe (Gedeo Zone)",
+      "altitude": "1950-2200m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Wolisho",
+        "Dega"
+      ],
+      "tastingNotes": [
+        "apricot marmalade",
+        "melon",
+        "peach juice",
+        "sweet citrus",
+        "black tea"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

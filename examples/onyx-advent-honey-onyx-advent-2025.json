@@ -1,0 +1,46 @@
+{
+  "profileType": 0,
+  "title": "Honey Onyx Advent 2025",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93,
+    90.5,
+    90.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93,
+    90.5,
+    87.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/Avos",
+    "creator": "Fellow / Onyx Coffee Lab",
+    "beanTarget": "Honey process coffees (Onyx Advent 2025: Colombia Aponte Village Honey, El Salvador Santa Rosa Honey)",
+    "notes": "Onyx Advent Calendar 2025 honey process profile. Declining temps for syrupy sweetness.",
+    "brewLink": "https://brew.link/p/Avos",
+    "bean": {
+      "roaster": "Onyx Coffee Lab",
+      "name": "Honey Onyx Advent 2025",
+      "origin": null,
+      "altitude": null,
+      "processing": "honey",
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "roaster",
+    "trustLevel": "high",
+    "originNote": "Created by Onyx Coffee Lab for their Advent Calendar"
+  }
+}

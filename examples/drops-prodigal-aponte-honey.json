@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Prodigal, Aponte Honey",
+  "ratio": 17,
+  "bloomEnabled": false,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    93,
+    93,
+    93
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 1,
+  "batchPulseTemperatures": [
+    93,
+    92.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/ZH4Z",
+    "creator": "Fellow Drops / Prodigal Coffee",
+    "beanTarget": "Prodigal Coffee Aponte Honey (Colombia)",
+    "notes": "Honey process Colombian. Bloom DISABLED. Flat 93C pulses. Very short 1s batch interval.",
+    "brewLink": "https://brew.link/p/ZH4Z",
+    "bean": {
+      "roaster": "Prodigal Coffee",
+      "name": "Aponte Honey",
+      "origin": "Colombia, Narino (Aponte Village)",
+      "altitude": "2150m",
+      "processing": "honey",
+      "roastLevel": "light",
+      "varietals": [
+        "Caturra"
+      ],
+      "tastingNotes": [
+        "blackberry",
+        "cherry",
+        "grape",
+        "honeycrisp apple"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

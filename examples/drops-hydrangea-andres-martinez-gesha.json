@@ -1,0 +1,47 @@
+{
+  "id": "d96",
+  "profileType": 0,
+  "title": "Hydrangea, Andres Martinez Gesha",
+  "ratio": 15.5,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 45,
+  "bloomTemperature": 90,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    92,
+    88,
+    84
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 1,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    90
+  ],
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Hydrangea Coffee",
+      "name": "Andres Martinez Gesha",
+      "origin": "Colombia, Cauca",
+      "altitude": "1870m",
+      "processing": "semi-washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Gesha"
+      ],
+      "tastingNotes": [
+        "bergamot",
+        "jasmine",
+        "peach"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Methodical, Berry Spice",
+  "ratio": 15,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    93,
+    92,
+    91
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93,
+    92,
+    91
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/My23",
+    "creator": "Fellow Drops / Methodical Coffee",
+    "beanTarget": "Methodical Coffee Berry Spice",
+    "notes": "Interesting: hot 96C bloom but cooler 93-91C declining pulses. Ratio 1:15.",
+    "brewLink": "https://brew.link/p/My23",
+    "bean": {
+      "roaster": "Methodical Coffee",
+      "name": "Berry Spice",
+      "origin": "Colombia, Huila (Acevedo)",
+      "altitude": "1750m",
+      "processing": "anaerobic natural/washed hybrid",
+      "roastLevel": "light",
+      "varietals": [
+        "Java"
+      ],
+      "tastingNotes": [
+        "berries",
+        "baking spices",
+        "molasses"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

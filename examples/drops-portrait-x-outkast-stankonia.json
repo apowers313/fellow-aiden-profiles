@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Portrait x OutKast, Stankonia",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 35,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    96,
+    96,
+    96
+  ],
+  "overallTemperature": 96,
+  "meta": {
+    "source": "https://brew.link/p/YrR0",
+    "creator": "Fellow Drops / Portrait Coffee",
+    "beanTarget": "Portrait Coffee Stankonia blend",
+    "notes": "Fellow Drops collaboration with Portrait Coffee and OutKast. Flat temperature profile at 96C.",
+    "brewLink": "https://brew.link/p/YrR0",
+    "bean": {
+      "roaster": "Portrait Coffee",
+      "name": "Stankonia (OutKast Collaboration)",
+      "origin": "Rwanda / Colombia",
+      "altitude": "1500m",
+      "processing": "natural / washed",
+      "roastLevel": "medium",
+      "varietals": [
+        "Red Bourbon"
+      ],
+      "tastingNotes": [
+        "green apple",
+        "strawberry",
+        "brown sugar"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

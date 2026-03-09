@@ -1,0 +1,49 @@
+{
+  "profileType": 0,
+  "title": "Decaf (Dark Matter Sin Cafeina)",
+  "ratio": 14,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 5,
+  "bloomTemperature": 96.11,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 60,
+  "ssPulseTemperatures": [
+    96.11,
+    96.11
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    96.11,
+    96.11,
+    96.11
+  ],
+  "overallTemperature": 96.11,
+  "meta": {
+    "source": "https://brew.link/p/ukuu",
+    "creator": "Fellow Drops / Dark Matter Coffee",
+    "beanTarget": "Dark Matter Coffee Sin Cafeina Decaf",
+    "notes": "Decaf profile. Very short 5s bloom. Low ratio 1:14. Flat 96.11C (205F). Long 60s SS pulse interval.",
+    "brewLink": "https://brew.link/p/ukuu",
+    "bean": {
+      "roaster": "Dark Matter Coffee",
+      "name": "Sin Cafeina (Decaf)",
+      "origin": "Colombia",
+      "altitude": null,
+      "processing": "Swiss Water decaf",
+      "roastLevel": "medium",
+      "varietals": null,
+      "tastingNotes": [
+        "plum",
+        "dark chocolate",
+        "floral"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

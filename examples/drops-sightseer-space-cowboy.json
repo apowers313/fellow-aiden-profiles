@@ -1,0 +1,50 @@
+{
+  "id": "d95",
+  "profileType": 0,
+  "title": "Sightseer, Space Cowboy",
+  "ratio": 16.5,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 30,
+  "bloomTemperature": 94.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 2,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    94.5,
+    94.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    94.5,
+    94.5
+  ],
+  "overallTemperature": 94.5,
+  "isDefaultProfile": false,
+  "folder": "Drops",
+  "meta": {
+    "bean": {
+      "roaster": "Sightseer Coffee",
+      "name": "Space Cowboy",
+      "origin": "Ethiopia, Yirgacheffe",
+      "altitude": "2040m",
+      "processing": "natural",
+      "roastLevel": "light-medium",
+      "varietals": [
+        "Heirloom"
+      ],
+      "tastingNotes": [
+        "blueberry jam",
+        "hibiscus",
+        "peach cobbler",
+        "rose",
+        "mixed berries"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

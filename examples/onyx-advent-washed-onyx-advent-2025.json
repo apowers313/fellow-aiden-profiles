@@ -1,0 +1,49 @@
+{
+  "profileType": 0,
+  "title": "Washed Onyx Advent 2025",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 35,
+  "bloomTemperature": 94.5,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 4,
+  "ssPulsesInterval": 30,
+  "ssPulseTemperatures": [
+    93,
+    92,
+    91,
+    90
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 5,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    96,
+    93,
+    93,
+    90.5,
+    90.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/xFNh",
+    "creator": "Fellow / Onyx Coffee Lab",
+    "beanTarget": "Washed process coffees (Onyx Advent 2025: Kenya Gakuyu-ini AA, Guatemala El Socorro, Colombia Pink Bourbon, etc.)",
+    "notes": "Onyx Advent Calendar 2025 washed process profile. Declining temps for bright clarity.",
+    "brewLink": "https://brew.link/p/xFNh",
+    "bean": {
+      "roaster": "Onyx Coffee Lab",
+      "name": "Washed Onyx Advent 2025",
+      "origin": null,
+      "altitude": null,
+      "processing": "washed",
+      "roastLevel": null,
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "roaster",
+    "trustLevel": "high",
+    "originNote": "Created by Onyx Coffee Lab for their Advent Calendar"
+  }
+}

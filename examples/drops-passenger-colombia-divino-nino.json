@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Passenger, Colombia Divino Nino",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2.5,
+  "bloomDuration": 40,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    96,
+    94,
+    93
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 25,
+  "batchPulseTemperatures": [
+    96,
+    94,
+    93
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/bbY9",
+    "creator": "Fellow Drops / Passenger Coffee",
+    "beanTarget": "Passenger Coffee Colombia Divino Nino",
+    "notes": "Colombian single origin from Passenger Coffee. Declining temperature profile.",
+    "brewLink": "https://brew.link/p/bbY9",
+    "bean": {
+      "roaster": "Passenger Coffee",
+      "name": "Colombia Divino Nino",
+      "origin": "Colombia, Huila (Suaza)",
+      "altitude": "1300-1700m",
+      "processing": "washed",
+      "roastLevel": "light",
+      "varietals": [
+        "Field Blend"
+      ],
+      "tastingNotes": [
+        "cherry",
+        "marzipan",
+        "caramel"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}

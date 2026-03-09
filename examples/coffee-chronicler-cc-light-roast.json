@@ -1,0 +1,47 @@
+{
+  "profileType": 0,
+  "title": "CC Light roast",
+  "ratio": 17,
+  "bloomEnabled": true,
+  "bloomRatio": 3,
+  "bloomDuration": 40,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 23,
+  "ssPulseTemperatures": [
+    96,
+    93.5,
+    91.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 2,
+  "batchPulsesInterval": 45,
+  "batchPulseTemperatures": [
+    94,
+    94,
+    94,
+    94
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/PGbM",
+    "creator": "Coffee Chronicler",
+    "beanTarget": "Light roast coffees",
+    "notes": "Light roast recipe, optimized for single serve basket. Declining temperature profile for SS pulses.",
+    "brewLink": "https://brew.link/p/PGbM",
+    "bean": {
+      "roaster": null,
+      "name": "CC Light Roast",
+      "origin": null,
+      "altitude": null,
+      "processing": null,
+      "roastLevel": "light",
+      "varietals": null,
+      "tastingNotes": null
+    },
+    "origin": "reviewer",
+    "trustLevel": "medium",
+    "originNote": "Created by coffee reviewer Coffee Chronicler"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "profileType": 0,
+  "title": "Ethiopia Yirgacheffe Adado Proud Mary",
+  "ratio": 16,
+  "bloomEnabled": true,
+  "bloomRatio": 2,
+  "bloomDuration": 30,
+  "bloomTemperature": 96,
+  "ssPulsesEnabled": true,
+  "ssPulsesNumber": 3,
+  "ssPulsesInterval": 20,
+  "ssPulseTemperatures": [
+    93.5,
+    90.5,
+    90.5
+  ],
+  "batchPulsesEnabled": true,
+  "batchPulsesNumber": 3,
+  "batchPulsesInterval": 30,
+  "batchPulseTemperatures": [
+    93.5,
+    90.5,
+    90.5
+  ],
+  "overallTemperature": null,
+  "meta": {
+    "source": "https://brew.link/p/P1Ep",
+    "creator": "Fellow Drops / Proud Mary Coffee",
+    "beanTarget": "Proud Mary Coffee Ethiopia Yirgacheffe Adado Natural",
+    "notes": "Hot 96C bloom then declining pulse temps from 93.5 to 90.5C.",
+    "brewLink": "https://brew.link/p/P1Ep",
+    "bean": {
+      "roaster": "Proud Mary Coffee",
+      "name": "Ethiopia Yirgacheffe Adado",
+      "origin": "Ethiopia, Yirgacheffe",
+      "altitude": null,
+      "processing": "natural",
+      "roastLevel": "light",
+      "varietals": [
+        "Heirloom"
+      ],
+      "tastingNotes": [
+        "raspberry",
+        "black cherry",
+        "cacao"
+      ]
+    },
+    "origin": "fellow-drops",
+    "trustLevel": "high",
+    "originNote": "Created by roaster in partnership with Fellow for their specific bean"
+  }
+}
